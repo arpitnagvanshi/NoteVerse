@@ -1,0 +1,6 @@
+{
+  "name": "NoteVerse",
+  "description": "AI-powered educational app for CBSE, ICSE, and State Boards with personalized notes, PYQs, interactive 3D models, mind maps, voice teacher, flashcards, and AI doubt solver.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
